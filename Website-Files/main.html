@@ -1,0 +1,124 @@
+<!DOCTYPE HTML>
+<html lang="en">
+
+    <head>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Basic&family=Bebas+Neue&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap" rel="stylesheet">
+
+        <link rel="icon" type="image/png" href="pics/Icon2.png">
+
+        <link rel="stylesheet" href="main.css">
+
+    </head>
+    <body>
+        <div class="TitleText">
+            <h1>The Democratic Aviation Dilemma</h1>
+            <h3>Scroll to read more</h3>
+        </div>
+        <br><br><br>
+        <div class="content">
+            <h2>Introduction</h2>
+            <p>Hi! Welcome to this weirdly intriguing explorables where I try to explain an interesting phenomenon. Here's a question for you. Which airplane seat (below) looks to be more expensive?</p>
+            <div class="PlaneSeatComparison">
+                <img src="Pictures/QSuiteBusiness.png" class="AFC">
+                <img src="Pictures/AmericanFirstClass.jpg" class="QBC">
+            </div>
+            <p>Hmm. They both look pretty cool, dont you think? But here's the twist. The image on the left shows Qatar Airways' business class, while the image on the right shows American Airlines' flagship first class. Think about it. They look exactly the same- The BEST offering from an American carrier, is arguably worse than a mediocre offering on a Gulf carrier. But this isnt just a wierd coincidence. Carriers from non- democratic nations consistently rank higher than carriers from democratic nations in basically every single aviation award.</p>
+            <p>Today's explorable focuses on why this happens.</p>
+
+
+
+            <br><br>
+            <h2>01. The Price</h2>
+            <p>A common conclusion that most of us have probably arrived at is "Oh, the business class on Qatar must be way more expensive compared to American Airlines' first class." But no. That's the funny part. Carriers like Singapore Airlines, Qatar Airways, and Emirates are usually 50% cheaper than western alternatives on the same routes</p>
+            <p>Here's a slider to show the prices of a round tripone-stop flight from London to Sydney on both British Airways and Qatar Airways </p>
+            <div class="PriceGraph">
+                <input
+                    type="range"
+                    id="priceSlider"
+                    min="900"
+                    max="1200"
+                    value="1000"
+                    step="5"
+                >
+
+                <p class="QTRSlider">Qatar Airways: $<span id="singaporePrice" class="Price">1000</span></p>
+
+                <p class="BRTSlider">British Airways: $<span id="americanPrice" class="Price">1400</span></p>
+            </div>
+            <br>
+            <p>That's nearly a 1.5x increase in price. And this just takes into account the ticket value for economy class. The price differences in business and first class are much much wider.</p>
+
+            <br><br>
+            <h2>02. The Service</h2>
+            <p>"But ohh western carriers provide waaaay better service, better lounge access, better in flight meals, and soo much more-" NO. They simply dont. Dont even take my word for it lol. Here's the Skytrax Award (The Oscars of Aviation) winners from 2022-2026.</p><br><br><br>
+
+            <div class="SKYTRAX">
+                <input type="range" id="yearSlider" min="0" max="4" step="1" value="0">
+
+                <h2 id="year" class="Year">2022</h2>
+
+                <p>1st: <span id="first"></span></p>
+                <p>2nd: <span id="second"></span></p>
+                <p>3rd: <span id="third"></span></p>
+            </div>
+            <br>
+            <p>So what exactly do we se here. Not a single western carrier has even been ranked in the top 3, let alone the top 5. And what's a pattern we notice here? None of these airlines are backed by democratic governments. All of the airlines ranked here come from, at best, heavily flawed democracies.
+            </p>
+
+
+            <br><br>
+            <h2>03. Money?</h2>
+            <p>Another argument that people can come up with for the underperformance of western carriers would be money. It could be argued that, well, gulf carriers practically have an infinite supply of jet fuel, considering that well, their home bases are build on oilfields. This IS a good argument, but there are also several flaws</p>
+            <p>But stay with me while I do the math here. Reports show that Emirates pays $0.64 per liter of jet fuel, while carriers like United pay $0.73, which adds up quickly. For a flight from New York's JFK to Dubai's DXB, roughly 150,000 liters of jet fuel are burnt, costing Emirates $96,000, and United $109,500 for the same flight. That's a difference of $13,500 in fuel costs alone, for the same flight. But here's where ig gets interesting. This route is a VERY popular route, and both Emirates and United usually fly full flights between JFK and DXB. And United, on average, has more seats than Emirates on their long haul flights, causing them to be able to easily make up the $13,500 deficit.</p>
+            <div class="Fuel">
+                            <div class="fuel-box">
+
+                <h2>Boeing 777 Fuel Consumption</h2>
+
+                <input
+                    type="range"
+                    id="fuelSlider"
+                    min="0"
+                    max="200000"
+                    step="5000"
+                    value="150000"
+                >
+
+                <p class="FuelP">Fuel Burnt: <span id="litres">150,000</span> L</p>
+
+                <p>Emirates Fuel Cost: $<span id="emiratesCost" class="Price">96,000</span></p>
+
+                <p>United Fuel Cost: $<span id="unitedCost" class="Price">109,500</span></p>
+
+                <p>Difference: $<span id="difference" class="Price">13,500</span></p>
+
+            </div>
+        </div>
+            <br>
+            <p>For context, 100,000 liters of fuel would get you from London to Dubai, with a flight time of around 9 hours.</p>
+
+
+
+            <br><br>
+            <h2>Some more interesting stuff?</h2>
+            <p>Take a look at the flight map below. It shows you every single destination served by United Airlines and Etihad Airways respectively (I apologise for the bad quality photos, they're hard to find in the correct format)</p>
+            <div class="fm">
+                <img src="Pictures/UnitedFlightMap.jpg" class="UFM"><img src="Pictures/EtihadFlightMap.png" class="EFM">
+            </div>
+            <p>So what do we see here. United serves primarily as a domestic carrier, with a handful of international routes. Etihad on the other hand, serves exclusively as an international carrier - With it operating a single domestic flight, and Emirates, the nation's flag carrier, operating no domestic flights whatsoever.</p>
+
+            <br><br>
+
+
+            <h2>Conclusions </h2>
+            <p>There's a simple answer to this. Carriers like Delta, choose to compete domestically with carriers like United and American. They choose to lose a customer base in the Asia Pacific region and would rather compete domestically</p>
+
+            <script src="main.js"></script>
+            
+        </div>
+    <script src="main.js"></script>
+    </body>
+</html>

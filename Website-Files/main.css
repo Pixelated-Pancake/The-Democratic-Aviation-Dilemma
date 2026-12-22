@@ -1,0 +1,106 @@
+body {
+    background-image: url('Pictures/Background.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+h1 {
+    font-size: 200px;
+    font-family: 'bebas neue';
+    line-height: 200px;
+    color: #fafae0;
+    letter-spacing: 2px;
+    text-align: center;
+}
+
+h2 {
+    color: #fafae0;
+    font-family: 'bebas neue';
+    letter-spacing: 1.1px;
+    font-size: 50px;
+}
+
+.TitleText {
+    margin-top: -40px;
+    justify-content: center;
+}
+
+h3 {
+    font-family: 'bebas neue';
+    text-align: center;
+    font-size: 30px;
+    margin-top: -100px;
+    color: #fafae0;
+    letter-spacing: 1.25px;
+}
+
+.content {
+    margin-left: 20px;
+
+}
+
+p {
+    color: #fafae0;
+    font-family: 'basic';
+    font-size: 30px;
+}
+
+.AFC {
+    max-width: 600px;
+    border-radius: 5px;
+}
+
+.QBC {
+    max-width: 600px;
+    border-radius: 5px;
+}
+
+.PlaneSeatComparison {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.PriceGraph {
+    text-align: center;
+}
+
+.BRTSlider,
+.QTRSlider {
+    font-family: 'bebas neue';
+    line-height: 15px;
+    font-size: 40px;
+}
+
+.Price {
+    color: #80ef80;
+}
+
+.SKYTRAX {
+    text-align: center;
+    line-height: 15px;
+}
+
+.Year {
+    color: #90e0ef;
+}
+
+.Fuel {
+    text-align: center;
+}
+
+.UFM,
+.EFM {
+    width: 600px;
+    height: 500px;
+    border-radius: 5px;
+    
+}
+
+.fm {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
